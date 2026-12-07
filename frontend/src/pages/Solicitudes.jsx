@@ -2,8 +2,8 @@ import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
 
-const API_SOLICITUDES = 'http://127.0.0.1:5000/api/solicitudes';
-const API_BENEFICIARIOS = 'http://127.0.0.1:5000/api/beneficiarios';
+const API_SOLICITUDES = 'https://bienestar-dif-api.onrender.com/api/solicitudes';
+const API_BENEFICIARIOS = 'https://bienestar-dif-api.onrender.com/api/beneficiarios';
 const obtenerFechaActual = () => {
     const hoy = new Date();
 

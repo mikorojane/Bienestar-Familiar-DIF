@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
 
-const API = 'http://127.0.0.1:5000/api/beneficiarios';
+const API = 'https://bienestar-dif-api.onrender.com/api/beneficiarios';
 
 function Beneficiarios() {
     const navigate = useNavigate();
@@ -16,7 +16,7 @@ function Beneficiarios() {
     const [mensaje, setMensaje] = useState('');
     const [cargando, setCargando] = useState(false);
 
-    // GET: cargar los registros existentes
+    
     const cargarBeneficiarios = async () => {
         try {
             const respuesta = await axios.get(API);
@@ -38,7 +38,6 @@ function Beneficiarios() {
         setDomicilio('');
     };
 
-    // POST o PUT: guardar o actualizar
     const guardarBeneficiario = async (e) => {
         e.preventDefault();
         setMensaje('');
@@ -146,7 +145,7 @@ function Beneficiarios() {
         window.scrollTo(0, 0);
     };
 
-    // DELETE: eliminar un registro
+    
     const eliminarBeneficiario = async (id) => {
         const confirmar = window.confirm(
             '¿Estás seguro de eliminar este beneficiario?'

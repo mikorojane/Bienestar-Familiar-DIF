@@ -1,8 +1,7 @@
-
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
-const API_URL = 'http://127.0.0.1:5000';
+const API_URL = 'https://bienestar-dif-api.onrender.com';
 
 function Usuarios() {
     const navigate = useNavigate();

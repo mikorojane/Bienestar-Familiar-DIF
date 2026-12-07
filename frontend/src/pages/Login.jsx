@@ -16,15 +16,11 @@ function Login() {
     setError(false);
     setCargando(true);
 
-    try {
-      const respuesta = await axios.post('http://127.0.0.1:5000/api/login', {
-        username,
-        password
+    try { const respuesta = await axios.post('https://bienestar-dif-api.onrender.com/api/login',{
+      password
       });
 
       if (respuesta.data.success) {
-
-        // Guardar el token JWT
         sessionStorage.setItem(
           'tokenDIF',
           respuesta.data.access_token
