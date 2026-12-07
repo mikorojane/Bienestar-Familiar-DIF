@@ -16,9 +16,14 @@ function Login() {
     setError(false);
     setCargando(true);
 
-    try { const respuesta = await axios.post('https://bienestar-dif-api.onrender.com/api/login',{
-      password
-      });
+  try {
+  const respuesta = await axios.post(
+    'https://bienestar-dif-api.onrender.com/api/login',
+    {
+      username: username,
+      password: password
+    }
+  );
 
       if (respuesta.data.success) {
         sessionStorage.setItem(
